@@ -1,4 +1,4 @@
-# Sistemas de Programación no Convencional de Robots (7570)
+# Sistemas de Programación no Convencional de Robots (7512)
 ### Cátedra Merlino – FIUBA
 
 ## Resúmenes disponibles
